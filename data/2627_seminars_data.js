@@ -113,7 +113,7 @@ const data_2627 = [
     abstract: ""
   },
   {
-    type: "free",
+    type: "reserved",
     date: "2026-12-10",
     time: "10:00",
     place: "Astrotech Jura",
