@@ -113,13 +113,13 @@ const data_2627 = [
     abstract: ""
   },
   {
-    type: "reserved",
+    type: "seminar",
     date: "2026-12-10",
     time: "10:00",
     place: "Astrotech Jura",
-    speaker: "",
-    title: "",
-    abstract: ""
+    speaker: "Laura Ramirez Galeano",
+    title: "From Internal Gravity Waves to Gravito-Inertial Waves: Impact on the angular momentum transport in solar-type stars",
+    abstract: "Internal gravity waves (IGWs) have long been recognized as a promising mechanism for angular momentum redistribution in stellar interiors. However, despite their inherently close connection with stellar rotation, their theoretical formalism and their treatment in 1-dimensional stellar evolution models has largely relied on prescriptions derived within the non-rotating framework. Rotation, through the Coriolis acceleration, fundamentally modifies the nature of these waves, giving rise to gravito-inertial waves (GIWs) and potentially altering their efficiency in transporting angular momentum.  In this work, we revisit wave-induced angular momentum transport in rotating stars by developing a theoretical framework that consistently accounts for the influence of rotation on wave excitation, propagation and dissipation. We implement this new framework in the 1D stellar evolution code STAREVOL, allowing us to investigate the consequence of moving from classical IGW treatment to a GIW description for the rotational evolution of solar-type stars.  In particular we explore how rotation modifies the spectrum of excited waves, their penetration into stellar radiative interiors and their efficiency in redistributing angular momentum. We compare evolutionary models without wave-induced angular momentum transport, models using classical IGWs prescription and models based on the new GIWs treatment. These results provide new insights into the role of GIWs in shaping the internal rotation profiles, surface rotational evolution and chemical mixing of low-mass stars."
   },
   {
     type: "free",
